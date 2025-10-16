@@ -1,0 +1,1 @@
+self.__INTERCEPTION_ROUTE_REWRITE_MANIFEST="[{\"source\":\"/news/:slug/image\",\"destination\":\"/news/:slug/(.)image\",\"has\":[{\"type\":\"header\",\"key\":\"next-url\",\"value\":\"\\\\/news(?:\\\\/([^\\\\/#\\\\?]+?))(?:\\\\/(.*))?[\\\\/#\\\\?]?\"}],\"regex\":\"^\\\\/news(?:\\\\/([^\\\\/]+?))\\\\/image(?:\\\\/)?$\"}]"
